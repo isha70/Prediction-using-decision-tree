@@ -1,5 +1,5 @@
-hr_train=read.csv("C:/Users/Namdeo/Downloads/hr_train.csv", stringsAsFactors = F)
-hr_test=read.csv("C:/Users/Namdeo/Downloads/hr_test.csv", stringsAsFactors = F)
+hr_train=read.csv("C:/hr_train.csv", stringsAsFactors = F)
+hr_test=read.csv("C:/hr_test.csv", stringsAsFactors = F)
 
 hr_test$left= NA
 
